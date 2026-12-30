@@ -12,3 +12,6 @@ require __DIR__.'/settings.php';
 require __DIR__.'/web/settings.php';
 require __DIR__.'/web/banners.php';
 require __DIR__.'/web/categories.php';
+require __DIR__.'/web/brands.php';
+require __DIR__.'/web/suppliers.php';
+require __DIR__.'/web/products.php';

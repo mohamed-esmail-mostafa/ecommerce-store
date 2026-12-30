@@ -23,6 +23,24 @@ export default function useAdminLinks() {
             icon: Settings2,
             label:tCommon("categories")
         },
+        {
+            key: 'brands',
+            href: '/brands/page',
+            icon: Settings2,
+            label:tCommon("brands")
+        },
+        {
+            key: 'suppliers',
+            href: '/suppliers/page',
+            icon: Settings2,
+            label:tCommon("suppliers")
+        },
+        {
+            key: 'products',
+            href: '/products/page',
+            icon: Settings2,
+            label:tCommon("products")
+        },
     ]
   return {
     adminLinks

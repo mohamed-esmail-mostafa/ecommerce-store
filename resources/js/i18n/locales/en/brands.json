@@ -1,0 +1,10 @@
+{
+    "page_title": "Brands Management",
+    "page_subtitle": "Manage brand catalog",
+    "add_brand": "Add Brand",
+    "edit_brand": "Edit Brand",
+    "total_brands": "Total Brands",
+    "search_placeholder": "Search brands...",
+    "name": "Brand Name",
+    "name_placeholder": "e.g. Nike, Apple, Samsung..."
+}

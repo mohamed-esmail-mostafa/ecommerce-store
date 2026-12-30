@@ -7,12 +7,18 @@ import arCommon from './locales/ar/common.json'
 import arAuth from './locales/ar/auth.json'
 import arBanner from './locales/ar/banners.json'
 import arCategories from './locales/ar/categories.json'
+import arBrands from './locales/ar/brands.json'
+import arProducts from './locales/ar/products.json'
+import arSuppliers from './locales/ar/suppliers.json'
 
 // English Files
 import enCommon from './locales/en/common.json'
 import enAuth from './locales/en/auth.json'
 import enBanner from './locales/en/banners.json'
 import enCategories from './locales/en/categories.json'
+import enBrands from './locales/en/brands.json'
+import enProducts from './locales/en/products.json'
+import enSuppliers from './locales/en/suppliers.json'
 
 i18n
   .use(LanguageDetector)
@@ -24,12 +30,18 @@ i18n
         auth:enAuth,
         banners:enBanner,
         categories: enCategories,
+        brands: enBrands,
+        products: enProducts,
+        suppliers: enSuppliers,
       },
       ar: { 
         common: arCommon,
         auth:arAuth ,
         banners:arBanner,
         categories: arCategories,
+        brands: arBrands,
+        products: arProducts,
+        suppliers: arSuppliers,
       },
     },
     lng: 'ar',
@@ -39,7 +51,10 @@ i18n
           'common',
           'auth',
           'banners',
-          'categories'
+          'categories',
+          'brands',
+          'products',
+          'suppliers'
         ],
     interpolation: {
       escapeValue: false,
