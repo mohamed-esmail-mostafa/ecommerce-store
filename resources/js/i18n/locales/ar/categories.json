@@ -1,0 +1,19 @@
+{
+    "page_title": "الأقسام",
+    "page_subtitle": "إضافة أو تعديل تفاصيل القسم والقسم الرئيسي والصورة",
+    "add_category": "إضافة قسم",
+    "edit_category": "تعديل القسم",
+    "all_categories": "كل الأقسام",
+    "main_categories": "الأقسام الرئيسية",
+    "main_category": "قسم رئيسي",
+    "subcategories": "الأقسام الفرعية",
+    "search_placeholder": "ابحث عن قسم...",
+    "image": "صورة القسم",
+    "parent_category": "القسم الرئيسي",
+    "select_parent_category": "اختر القسم الرئيسي",
+    "no_parent": "بدون (قسم رئيسي)",
+    "name_ar_placeholder": "مثال: الحلويات، المشروبات، الأطباق الرئيسية",
+    "name_en_placeholder": "مثال: Desserts, Beverages, Main Course",
+    "description_ar_placeholder": "وصف اختياري للقسم...",
+    "description_en_placeholder": "وصف اختياري للقسم بالإنجليزية..."
+}

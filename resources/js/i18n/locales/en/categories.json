@@ -1,0 +1,19 @@
+{
+    "page_title": "Categories",
+    "page_subtitle": "Add or edit category details, parent category, and image",
+    "add_category": "Add Category",
+    "edit_category": "Edit Category",
+    "all_categories": "All Categories",
+    "main_categories": "Main Categories",
+    "main_category": "Main Category",
+    "subcategories": "Subcategories",
+    "search_placeholder": "Search categories...",
+    "image": "Category Image",
+    "parent_category": "Parent Category",
+    "select_parent_category": "Select parent category",
+    "no_parent": "None (Main Category)",
+    "name_ar_placeholder": "e.g. Desserts, Beverages, Main Course",
+    "name_en_placeholder": "e.g. Desserts, Beverages, Main Course",
+    "description_ar_placeholder": "Optional Arabic description of the category...",
+    "description_en_placeholder": "Optional description of the category..."
+}
