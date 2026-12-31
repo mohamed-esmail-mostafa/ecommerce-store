@@ -17,6 +17,10 @@ class CategoryService
         //
     }
 
+
+    public function getAllCategories(){
+        return Category::all();
+    }
     public function GetAll()
     {
         return Category::with('parent')->latest()->get();

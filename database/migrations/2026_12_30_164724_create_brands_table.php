@@ -14,6 +14,9 @@ return new class extends Migration
         Schema::create('brands', function (Blueprint $table) {
             $table->id();
             $table->string('name');
+            $table->string('logo')->nullable();
+            $table->string('logo_id')->nullable();
+            $table->boolean('isActive')->default(true);
             $table->timestamps();
         });
     }
