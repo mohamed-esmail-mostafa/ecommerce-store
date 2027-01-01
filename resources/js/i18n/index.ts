@@ -10,6 +10,7 @@ import arCategories from './locales/ar/categories.json'
 import arBrands from './locales/ar/brands.json'
 import arProducts from './locales/ar/products.json'
 import arSuppliers from './locales/ar/suppliers.json'
+import arHome from './locales/ar/home.json'
 
 // English Files
 import enCommon from './locales/en/common.json'
@@ -19,6 +20,7 @@ import enCategories from './locales/en/categories.json'
 import enBrands from './locales/en/brands.json'
 import enProducts from './locales/en/products.json'
 import enSuppliers from './locales/en/suppliers.json'
+import enHome from './locales/en/home.json'
 
 i18n
   .use(LanguageDetector)
@@ -33,6 +35,7 @@ i18n
         brands: enBrands,
         products: enProducts,
         suppliers: enSuppliers,
+        home: enHome,
       },
       ar: { 
         common: arCommon,
@@ -42,6 +45,7 @@ i18n
         brands: arBrands,
         products: arProducts,
         suppliers: arSuppliers,
+        home: arHome,
       },
     },
     lng: 'ar',
@@ -54,7 +58,8 @@ i18n
           'categories',
           'brands',
           'products',
-          'suppliers'
+          'suppliers',
+          'home'
         ],
     interpolation: {
       escapeValue: false,

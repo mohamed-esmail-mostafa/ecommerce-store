@@ -3,12 +3,14 @@ import axios from 'axios'
 
 
 export default function useCategories() {
-    const {data , isLoading}=useQuery({
-        queryKey:['categories'],
-        queryFn:async ()=> await axios.get("/api/get/categories").then((res)=> res.data.data)
-    })
+  const { data, isLoading, isError, refetch } = useQuery({
+    queryKey: ['categories'],
+    queryFn: async () => await axios.get("/api/categories").then((res) => res.data.data)
+  })
   return {
-    categories:data,
-    categoriesLoading:isLoading
+    categories: data,
+    categoriesIsLoading: isLoading,
+    categoriesIsError: isError,
+    categoriesRefetch: refetch
   }
 }

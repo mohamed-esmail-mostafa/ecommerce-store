@@ -7,6 +7,9 @@ export default function useBanners() {
         queryFn: async () => await axios.get("/api/banners").then((res) => res.data.data)
     })
     return {
-      banners:data
+      banners:data,
+      bannersIsError:isError,
+      bannersIsLoading:isLoading,
+      bannersRefetch:refetch
     }
 }

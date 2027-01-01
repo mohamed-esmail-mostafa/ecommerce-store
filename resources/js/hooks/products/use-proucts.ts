@@ -3,12 +3,15 @@ import axios from 'axios'
 
 
 export default function useProucts() {
-  const {data , isLoading}=useQuery({
+  const {data , isLoading,isError,refetch}=useQuery({
         queryKey:['products'],
         queryFn:async ()=> await axios.get("/api/products").then((res)=> res.data.data)
     })
   return {
     products:data,
-    productsLoading:isLoading
+    productsIsLoading:isLoading,
+    productsIsError:isError,
+    productsRefetch:refetch
+
   }
 }
